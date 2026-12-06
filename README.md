@@ -4,7 +4,6 @@
 
 **Statistical modelling of how study habits, school type and family background relate to NSC marks**
 
-*STTN 327, North-West University*
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![statsmodels](https://img.shields.io/badge/statsmodels-4B5563?style=for-the-badge) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![seaborn](https://img.shields.io/badge/seaborn-4C72B0?style=for-the-badge)
 
@@ -61,4 +60,4 @@ The raw workbook (one sheet each for rural, urban and suburban learners) is not 
 
 ## 👤 Author
 
-Salang Gift, BSc Business Analytics (Data Science), North-West University
+Salang Gift
